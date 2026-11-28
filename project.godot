@@ -21,14 +21,13 @@ buses/default_bus_layout="uid://tfjyiyjo855m"
 
 [autoload]
 
-Dialogic="*uid://ds2q0uclmolvu"
 System="*uid://di5i2yvw0l8gr"
 EventBus="*uid://baa27hrm2a5wc"
 
 [debug]
 
 gdscript/warnings/unused_signal=0
-gdscript/warnings/untyped_declaration=1
+gdscript/warnings/untyped_declaration=0
 
 [dialogic]
 
@@ -64,7 +63,7 @@ window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/dialogic/plugin.cfg")
+enabled=PackedStringArray()
 
 [gui]
 

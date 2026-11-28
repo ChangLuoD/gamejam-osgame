@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/components/base_card/base_card.tscn" id="1_base_card"]
+[ext_resource type="Script" path="res://scenes/components/base_card/asset_card/asset_card.gd" id="2_asset_card"]
+
+[node name="AssetCard" instance=ExtResource("1_base_card")]
+script = ExtResource("2_asset_card")
+series_id = "food"
+card_level = 1

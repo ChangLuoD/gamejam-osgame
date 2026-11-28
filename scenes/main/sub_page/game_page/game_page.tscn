@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://kdb5fi5xqf77"]
+
+[ext_resource type="Script" uid="uid://gi167wgexbss" path="res://scenes/main/sub_page/game_page/game_page.gd" id="1_game_page"]
+[ext_resource type="PackedScene" path="res://game/view/board/world_map.tscn" id="2_world_map"]
+[ext_resource type="Script" uid="uid://3lsg1ciqkphy" path="res://game/view/hud/resource_bar.gd" id="3_resource_bar"]
+
+[node name="GamePage" type="Control" unique_id=214885195]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_game_page")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=314511113]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.08, 0.07, 1)
+
+[node name="Layout" type="MarginContainer" parent="." unique_id=346725253]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="Column" type="VBoxContainer" parent="Layout" unique_id=1786933226]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopRow" type="HBoxContainer" parent="Layout/Column" unique_id=639991478]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ResourceBar" type="PanelContainer" parent="Layout/Column/TopRow" unique_id=1489223551]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("3_resource_bar")
+
+[node name="MessageLabel" type="Label" parent="Layout/Column/TopRow" unique_id=488115266]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.93, 0.85, 0.62, 1)
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="MapFrame" type="MarginContainer" parent="Layout/Column" unique_id=1669625647]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="WorldMap" parent="Layout/Column/MapFrame" unique_id=1227276673 instance=ExtResource("2_world_map")]
+unique_name_in_owner = true
+layout_mode = 2

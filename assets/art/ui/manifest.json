@@ -1,0 +1,996 @@
+{
+  "version": "v02",
+  "generation": "Built-in image generation; reference-guided reconstruction, alpha cleanup and individual slicing. Not a lossless source-layer export.",
+  "background": {
+    "file": "01_棋盘背景/迎川楼外_棋盘方格背景.png",
+    "size": [
+      1560,
+      1008
+    ],
+    "opaque": true,
+    "grid": "保留深浅草地交替的正交方格棋盘；用于场景美术，不作为程序网格坐标来源。"
+  },
+  "assets": [
+    {
+      "id": "header_bar",
+      "file": "02_UI面板/header_bar.png",
+      "size": [
+        565,
+        89
+      ],
+      "alpha": true,
+      "source": "panels",
+      "source_rect": [
+        24,
+        260,
+        585,
+        348
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_ledger",
+      "file": "02_UI面板/resource_ledger.png",
+      "size": [
+        256,
+        549
+      ],
+      "alpha": true,
+      "source": "panels",
+      "source_rect": [
+        645,
+        25,
+        904,
+        575
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "invasion_panel",
+      "file": "02_UI面板/invasion_panel.png",
+      "size": [
+        462,
+        201
+      ],
+      "alpha": true,
+      "source": "panels",
+      "source_rect": [
+        1050,
+        212,
+        1510,
+        416
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skills_dock",
+      "file": "02_UI面板/skills_dock.png",
+      "size": [
+        701,
+        197
+      ],
+      "alpha": true,
+      "source": "panels",
+      "source_rect": [
+        20,
+        770,
+        720,
+        970
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "calendar_panel",
+      "file": "02_UI面板/calendar_panel.png",
+      "size": [
+        413,
+        225
+      ],
+      "alpha": true,
+      "source": "panels",
+      "source_rect": [
+        738,
+        755,
+        1155,
+        984
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "category_tray",
+      "file": "02_UI面板/category_tray.png",
+      "size": [
+        331,
+        244
+      ],
+      "alpha": true,
+      "source": "panels",
+      "source_rect": [
+        1180,
+        745,
+        1510,
+        990
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "button_normal",
+      "file": "03_UI控件/button_normal.png",
+      "size": [
+        234,
+        104
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        0,
+        0,
+        280,
+        270
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "button_hover",
+      "file": "03_UI控件/button_hover.png",
+      "size": [
+        234,
+        104
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        280,
+        0,
+        561,
+        270
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "button_pressed",
+      "file": "03_UI控件/button_pressed.png",
+      "size": [
+        234,
+        104
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        561,
+        0,
+        841,
+        270
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "button_disabled",
+      "file": "03_UI控件/button_disabled.png",
+      "size": [
+        234,
+        104
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        841,
+        0,
+        1122,
+        270
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "seal_blank",
+      "file": "03_UI控件/seal_blank.png",
+      "size": [
+        115,
+        181
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        1122,
+        0,
+        1402,
+        270
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "hanging_card_normal",
+      "file": "03_UI控件/hanging_card_normal.png",
+      "size": [
+        185,
+        335
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        0,
+        270,
+        280,
+        650
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "hanging_card_selected",
+      "file": "03_UI控件/hanging_card_selected.png",
+      "size": [
+        186,
+        334
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        280,
+        270,
+        561,
+        650
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "hanging_card_disabled",
+      "file": "03_UI控件/hanging_card_disabled.png",
+      "size": [
+        186,
+        328
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        561,
+        270,
+        841,
+        650
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "category_heading",
+      "file": "03_UI控件/category_heading.png",
+      "size": [
+        277,
+        110
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        841,
+        270,
+        1122,
+        650
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "military_flag_blank",
+      "file": "03_UI控件/military_flag_blank.png",
+      "size": [
+        144,
+        287
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        1122,
+        270,
+        1402,
+        650
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "progress_track",
+      "file": "03_UI控件/progress_track.png",
+      "size": [
+        248,
+        48
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        0,
+        650,
+        280,
+        840
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "progress_fill_green",
+      "file": "03_UI控件/progress_fill_green.png",
+      "size": [
+        248,
+        48
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        280,
+        650,
+        561,
+        840
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "progress_fill_red",
+      "file": "03_UI控件/progress_fill_red.png",
+      "size": [
+        248,
+        48
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        561,
+        650,
+        841,
+        840
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "food_meter_segment",
+      "file": "03_UI控件/food_meter_segment.png",
+      "size": [
+        121,
+        48
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        841,
+        650,
+        1122,
+        840
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "calendar_tick",
+      "file": "03_UI控件/calendar_tick.png",
+      "size": [
+        47,
+        105
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        1122,
+        650,
+        1402,
+        840
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "divider_gold",
+      "file": "03_UI控件/divider_gold.png",
+      "size": [
+        254,
+        34
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        0,
+        840,
+        280,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "tooltip_panel",
+      "file": "03_UI控件/tooltip_panel.png",
+      "size": [
+        253,
+        130
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        280,
+        840,
+        561,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "square_button_blank",
+      "file": "03_UI控件/square_button_blank.png",
+      "size": [
+        131,
+        127
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        561,
+        840,
+        841,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "upgrade_chevron",
+      "file": "03_UI控件/upgrade_chevron.png",
+      "size": [
+        96,
+        66
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        841,
+        840,
+        1122,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "alert_diamond",
+      "file": "03_UI控件/alert_diamond.png",
+      "size": [
+        75,
+        75
+      ],
+      "alpha": true,
+      "source": "widgets",
+      "source_rect": [
+        1122,
+        840,
+        1402,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_food",
+      "file": "04_独立图标/resource_food.png",
+      "size": [
+        209,
+        190
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        0,
+        0,
+        280,
+        280
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_silver",
+      "file": "04_独立图标/resource_silver.png",
+      "size": [
+        188,
+        126
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        280,
+        0,
+        561,
+        280
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_population",
+      "file": "04_独立图标/resource_population.png",
+      "size": [
+        217,
+        185
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        561,
+        0,
+        841,
+        280
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_culture",
+      "file": "04_独立图标/resource_culture.png",
+      "size": [
+        216,
+        159
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        841,
+        0,
+        1122,
+        280
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_engineering",
+      "file": "04_独立图标/resource_engineering.png",
+      "size": [
+        204,
+        131
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        1122,
+        0,
+        1402,
+        280
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "resource_labor",
+      "file": "04_独立图标/resource_labor.png",
+      "size": [
+        187,
+        178
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        0,
+        280,
+        280,
+        545
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_seed_homes",
+      "file": "04_独立图标/skill_seed_homes.png",
+      "size": [
+        212,
+        174
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        280,
+        280,
+        561,
+        545
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_merge_homes",
+      "file": "04_独立图标/skill_merge_homes.png",
+      "size": [
+        276,
+        143
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        561,
+        280,
+        841,
+        545
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_seed_build",
+      "file": "04_独立图标/skill_seed_build.png",
+      "size": [
+        218,
+        148
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        841,
+        280,
+        1122,
+        545
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_promote_2",
+      "file": "04_独立图标/skill_promote_2.png",
+      "size": [
+        215,
+        187
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        1122,
+        280,
+        1402,
+        545
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_promote_3",
+      "file": "04_独立图标/skill_promote_3.png",
+      "size": [
+        207,
+        211
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        0,
+        545,
+        280,
+        810
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_promote_4",
+      "file": "04_独立图标/skill_promote_4.png",
+      "size": [
+        218,
+        204
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        280,
+        545,
+        561,
+        810
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_merge_build",
+      "file": "04_独立图标/skill_merge_build.png",
+      "size": [
+        231,
+        152
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        561,
+        545,
+        841,
+        810
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_seed_silver",
+      "file": "04_独立图标/skill_seed_silver.png",
+      "size": [
+        207,
+        170
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        841,
+        545,
+        1122,
+        810
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_merge_silver",
+      "file": "04_独立图标/skill_merge_silver.png",
+      "size": [
+        250,
+        180
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        1122,
+        545,
+        1402,
+        810
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_seed_food",
+      "file": "04_独立图标/skill_seed_food.png",
+      "size": [
+        198,
+        184
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        0,
+        810,
+        280,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_merge_food",
+      "file": "04_独立图标/skill_merge_food.png",
+      "size": [
+        249,
+        143
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        280,
+        810,
+        561,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_clear",
+      "file": "04_独立图标/skill_clear.png",
+      "size": [
+        246,
+        181
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        561,
+        810,
+        841,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_sortie_1",
+      "file": "04_独立图标/skill_sortie_1.png",
+      "size": [
+        168,
+        197
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        841,
+        810,
+        1122,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_sortie_2",
+      "file": "04_独立图标/skill_sortie_2.png",
+      "size": [
+        194,
+        202
+      ],
+      "alpha": true,
+      "source": "icons",
+      "source_rect": [
+        1122,
+        810,
+        1402,
+        1122
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_tile_normal",
+      "file": "03_UI控件/skill_tile_normal.png",
+      "size": [
+        317,
+        386
+      ],
+      "alpha": true,
+      "source": "tiles",
+      "source_rect": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_tile_selected",
+      "file": "03_UI控件/skill_tile_selected.png",
+      "size": [
+        321,
+        386
+      ],
+      "alpha": true,
+      "source": "tiles",
+      "source_rect": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_tile_disabled",
+      "file": "03_UI控件/skill_tile_disabled.png",
+      "size": [
+        320,
+        385
+      ],
+      "alpha": true,
+      "source": "tiles",
+      "source_rect": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "skill_sortie_3",
+      "file": "04_独立图标/skill_sortie_3.png",
+      "size": [
+        345,
+        400
+      ],
+      "alpha": true,
+      "source": "tiles",
+      "source_rect": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "culture_ready_dot",
+      "file": "03_UI控件/culture_ready_dot.png",
+      "size": [
+        104,
+        100
+      ],
+      "alpha": true,
+      "source": "tiles",
+      "source_rect": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    },
+    {
+      "id": "warning_dot",
+      "file": "03_UI控件/warning_dot.png",
+      "size": [
+        101,
+        98
+      ],
+      "alpha": true,
+      "source": "tiles",
+      "source_rect": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "padding": 8,
+      "alpha_verified": true
+    }
+  ],
+  "usage_mapping": {
+    "resources": [
+      "resource_food",
+      "resource_silver",
+      "resource_population",
+      "resource_culture",
+      "resource_engineering",
+      "resource_labor"
+    ],
+    "skill_groups": {
+      "民居": [
+        "skill_seed_homes",
+        "skill_merge_homes"
+      ],
+      "营建": [
+        "skill_seed_build",
+        "skill_promote_2",
+        "skill_promote_3",
+        "skill_promote_4",
+        "skill_merge_build"
+      ],
+      "经济": [
+        "skill_seed_silver",
+        "skill_merge_silver"
+      ],
+      "粮食": [
+        "skill_seed_food",
+        "skill_merge_food"
+      ],
+      "灾难": [
+        "skill_clear"
+      ],
+      "兵防": [
+        "skill_sortie_1",
+        "skill_sortie_2",
+        "skill_sortie_3"
+      ]
+    },
+    "shared_controls": {
+      "top_menu": "button_normal / button_hover / button_pressed / button_disabled",
+      "skill_tiles": "skill_tile_normal / skill_tile_selected / skill_tile_disabled",
+      "six_category_trays": "category_tray + category_heading",
+      "dynamic_text": "All labels, costs, numbers and dates are drawn at runtime."
+    }
+  }
+}

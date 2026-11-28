@@ -1,0 +1,1410 @@
+{
+  "sceneSize": [
+    2040,
+    1320
+  ],
+  "tileSize": [
+    120,
+    120
+  ],
+  "outerGrid": [
+    17,
+    11
+  ],
+  "innerGrid": [
+    15,
+    9
+  ],
+  "innerBoardTopLeft": [
+    120,
+    120
+  ],
+  "background": {
+    "file": "背景/标准地格底图.png",
+    "position": [
+      0,
+      0
+    ]
+  },
+  "artPreview": "整场景落格验证.png",
+  "regularWallColumn": 9,
+  "gateRow": 5,
+  "interiorBounds": {
+    "x": 38,
+    "y": 68,
+    "width": 308,
+    "height": 262
+  },
+  "assets": [
+    {
+      "id": "grain_01",
+      "category": "粮田",
+      "accent": "绿色",
+      "level": 1,
+      "title": "育秧田",
+      "file": "建筑/粮田/L01_育秧田.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 3,
+        "row": 2
+      },
+      "validationRect": {
+        "x": 360,
+        "y": 240,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "竹青",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "grain_02",
+      "category": "粮田",
+      "accent": "绿色",
+      "level": 2,
+      "title": "双畦稻田",
+      "file": "建筑/粮田/L02_双畦稻田.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 4,
+        "row": 2
+      },
+      "validationRect": {
+        "x": 480,
+        "y": 240,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "竹青",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "grain_03",
+      "category": "粮田",
+      "accent": "绿色",
+      "level": 3,
+      "title": "水闸稻田",
+      "file": "建筑/粮田/L03_水闸稻田.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 5,
+        "row": 2
+      },
+      "validationRect": {
+        "x": 600,
+        "y": 240,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "竹青",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "grain_04",
+      "category": "粮田",
+      "accent": "绿色",
+      "level": 4,
+      "title": "晒谷棚田",
+      "file": "建筑/粮田/L04_晒谷棚田.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 6,
+        "row": 2
+      },
+      "validationRect": {
+        "x": 720,
+        "y": 240,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "竹青",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "grain_05",
+      "category": "粮田",
+      "accent": "绿色",
+      "level": 5,
+      "title": "仓田院",
+      "file": "建筑/粮田/L05_仓田院.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 7,
+        "row": 2
+      },
+      "validationRect": {
+        "x": 840,
+        "y": 240,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "竹青",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "salt_01",
+      "category": "盐业",
+      "accent": "白色",
+      "level": 1,
+      "title": "蓄卤槽",
+      "file": "建筑/盐业/L01_蓄卤槽.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 3,
+        "row": 4
+      },
+      "validationRect": {
+        "x": 360,
+        "y": 480,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "蛤白",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "salt_02",
+      "category": "盐业",
+      "accent": "白色",
+      "level": 2,
+      "title": "淋卤棚",
+      "file": "建筑/盐业/L02_淋卤棚.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 4,
+        "row": 4
+      },
+      "validationRect": {
+        "x": 480,
+        "y": 480,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "蛤白",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "salt_03",
+      "category": "盐业",
+      "accent": "白色",
+      "level": 3,
+      "title": "单灶盐棚",
+      "file": "建筑/盐业/L03_单灶盐棚.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 5,
+        "row": 4
+      },
+      "validationRect": {
+        "x": 600,
+        "y": 480,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "蛤白",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "salt_04",
+      "category": "盐业",
+      "accent": "白色",
+      "level": 4,
+      "title": "双灶盐坊",
+      "file": "建筑/盐业/L04_双灶盐坊.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 6,
+        "row": 4
+      },
+      "validationRect": {
+        "x": 720,
+        "y": 480,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "蛤白",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "salt_05",
+      "category": "盐业",
+      "accent": "白色",
+      "level": 5,
+      "title": "盐作仓院",
+      "file": "建筑/盐业/L05_盐作仓院.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 7,
+        "row": 4
+      },
+      "validationRect": {
+        "x": 840,
+        "y": 480,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "蛤白",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "home_01",
+      "category": "民居",
+      "accent": "红色",
+      "level": 1,
+      "title": "单间民居",
+      "file": "建筑/民居/L01_单间民居.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 3,
+        "row": 6
+      },
+      "validationRect": {
+        "x": 360,
+        "y": 720,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "朱红",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "home_02",
+      "category": "民居",
+      "accent": "红色",
+      "level": 2,
+      "title": "三间民居",
+      "file": "建筑/民居/L02_三间民居.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 4,
+        "row": 6
+      },
+      "validationRect": {
+        "x": 480,
+        "y": 720,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "朱红",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "home_03",
+      "category": "民居",
+      "accent": "红色",
+      "level": 3,
+      "title": "台门院",
+      "file": "建筑/民居/L03_台门院.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 5,
+        "row": 6
+      },
+      "validationRect": {
+        "x": 600,
+        "y": 720,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "朱红",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "home_04",
+      "category": "民居",
+      "accent": "红色",
+      "level": 4,
+      "title": "三合院",
+      "file": "建筑/民居/L04_三合院.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 6,
+        "row": 6
+      },
+      "validationRect": {
+        "x": 720,
+        "y": 720,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "朱红",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "home_05",
+      "category": "民居",
+      "accent": "红色",
+      "level": 5,
+      "title": "两进宅院",
+      "file": "建筑/民居/L05_两进宅院.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 7,
+        "row": 6
+      },
+      "validationRect": {
+        "x": 840,
+        "y": 720,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "朱红",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "build_01",
+      "category": "工程基建",
+      "accent": "蓝色",
+      "level": 1,
+      "title": "石料场",
+      "file": "建筑/工程基建/L01_石料场.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 3,
+        "row": 8
+      },
+      "validationRect": {
+        "x": 360,
+        "y": 960,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "靛蓝",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "build_02",
+      "category": "工程基建",
+      "accent": "蓝色",
+      "level": 2,
+      "title": "木作棚",
+      "file": "建筑/工程基建/L02_木作棚.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 4,
+        "row": 8
+      },
+      "validationRect": {
+        "x": 480,
+        "y": 960,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "靛蓝",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "build_03",
+      "category": "工程基建",
+      "accent": "蓝色",
+      "level": 3,
+      "title": "营造工地",
+      "file": "建筑/工程基建/L03_营造工地.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 5,
+        "row": 8
+      },
+      "validationRect": {
+        "x": 600,
+        "y": 960,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "靛蓝",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "build_04",
+      "category": "工程基建",
+      "accent": "蓝色",
+      "level": 4,
+      "title": "石木工坊",
+      "file": "建筑/工程基建/L04_石木工坊.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 6,
+        "row": 8
+      },
+      "validationRect": {
+        "x": 720,
+        "y": 960,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "靛蓝",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    },
+    {
+      "id": "build_05",
+      "category": "工程基建",
+      "accent": "蓝色",
+      "level": 5,
+      "title": "营造院",
+      "file": "建筑/工程基建/L05_营造院.png",
+      "textureSize": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        351
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ],
+      "validationTile": {
+        "column": 7,
+        "row": 8
+      },
+      "validationRect": {
+        "x": 840,
+        "y": 960,
+        "width": 120,
+        "height": 120
+      },
+      "paintedBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "fenceColor": "靛蓝",
+      "footprintBounds": {
+        "x": 16,
+        "y": 33,
+        "width": 352,
+        "height": 318
+      },
+      "interiorBounds": {
+        "x": 38,
+        "y": 68,
+        "width": 308,
+        "height": 262
+      },
+      "displaySize": [
+        120,
+        120
+      ]
+    }
+  ],
+  "fortifications": [
+    {
+      "id": "C09_R00",
+      "file": "城防/外圈接墙/C09_R00.png",
+      "kind": "wall",
+      "decoration": true,
+      "column": 9,
+      "row": 0,
+      "position": [
+        1080,
+        0
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R01",
+      "file": "城防/城墙/C09_R01.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 1,
+      "position": [
+        1080,
+        120
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R02",
+      "file": "城防/城墙/C09_R02.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 2,
+      "position": [
+        1080,
+        240
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R03",
+      "file": "城防/城墙/C09_R03.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 3,
+      "position": [
+        1080,
+        360
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R04",
+      "file": "城防/城墙/C09_R04.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 4,
+      "position": [
+        1080,
+        480
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R05",
+      "file": "城防/城门/C09_R05_迎川楼.png",
+      "kind": "gate",
+      "decoration": false,
+      "column": 9,
+      "row": 5,
+      "position": [
+        1080,
+        600
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R06",
+      "file": "城防/城墙/C09_R06.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 6,
+      "position": [
+        1080,
+        720
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R07",
+      "file": "城防/城墙/C09_R07.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 7,
+      "position": [
+        1080,
+        840
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R08",
+      "file": "城防/城墙/C09_R08.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 8,
+      "position": [
+        1080,
+        960
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R09",
+      "file": "城防/城墙/C09_R09.png",
+      "kind": "wall",
+      "decoration": false,
+      "column": 9,
+      "row": 9,
+      "position": [
+        1080,
+        1080
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "C09_R10",
+      "file": "城防/外圈接墙/C09_R10.png",
+      "kind": "wall",
+      "decoration": true,
+      "column": 9,
+      "row": 10,
+      "position": [
+        1080,
+        1200
+      ],
+      "textureSize": [
+        120,
+        120
+      ],
+      "displaySize": [
+        120,
+        120
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "groundFootprint": [
+        1,
+        1
+      ]
+    }
+  ]
+}

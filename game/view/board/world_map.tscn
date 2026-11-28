@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://game/view/board/world_map.gd" id="1_world_map"]
+[ext_resource type="Script" path="res://game/view/board/board_layer.gd" id="2_board_layer"]
+[ext_resource type="Texture2D" path="res://assets/art/map/backdrop.png" id="3_backdrop"]
+
+[node name="WorldMap" type="Control"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 400.0
+script = ExtResource("1_world_map")
+
+[node name="BackdropTexture" type="TextureRect" parent="."]
+layout_mode = 0
+mouse_filter = 2
+texture = ExtResource("3_backdrop")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="BoardLayer" type="Control" parent="."]
+z_index = 10
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("2_board_layer")

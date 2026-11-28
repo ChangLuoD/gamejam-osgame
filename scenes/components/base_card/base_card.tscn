@@ -1,0 +1,67 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/components/base_card/base_card.gd" id="1_base_card"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+resource_local_to_scene = true
+bg_color = Color(0.39, 0.55, 0.32, 0.42)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.62, 0.74, 0.55, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="BaseCard" type="PanelContainer"]
+custom_minimum_size = Vector2(96, 96)
+offset_right = 96.0
+offset_bottom = 96.0
+mouse_filter = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+script = ExtResource("1_base_card")
+
+[node name="Body" type="Control" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="CardIcon" type="TextureRect" parent="Body"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LevelLabel" type="Label" parent="Body"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -26.0
+offset_top = -22.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.99, 0.96, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.06, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 13
+text = "I"
+horizontal_alignment = 2
+vertical_alignment = 2

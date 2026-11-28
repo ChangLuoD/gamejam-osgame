@@ -1,7 +1,17 @@
-[gd_scene format=3 uid="uid://dbqnd0rqglgu1"]
+[gd_scene load_steps=2 format=3 uid="uid://dbqnd0rqglgu1"]
 
-[node name="Main" type="Control" unique_id=1003433040]
+[ext_resource type="PackedScene" path="res://scenes/main/sub_page/game_page/game_page.tscn" id="1_page"]
+
+[node name="Main" type="Control"]
 layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GamePage" parent="." instance=ExtResource("1_page")]
+layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
